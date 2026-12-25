@@ -11,4 +11,4 @@ Most of my open-source work is pinned below. Outside GitHub:
 - **Packages:** [`0x1-ai-memory`](https://www.npmjs.com/package/0x1-ai-memory) on npm · [`0x1-log`](https://pypi.org/project/0x1-log/) and [`0x1-nlp`](https://pypi.org/project/0x1-nlp/) on PyPI.
 - **Paper:** [Towards Trustless Academic Records in Higher Education](https://doi.org/10.1109/3ICT68299.2025.11442139) (IEEE 3ICT 2025, 3rd of 9 authors; [code](https://github.com/raihan0x1/blockchain_academic-record)).
 
-[raihan0x1.vercel.app](https://raihan0x1.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raihan0x1_/) · [Medium](https://nahiarhd.medium.com/) · [Email](mailto:raihanhd.dev@gmail.com)
+[raihan0x1.vercel.app](https://raihan0x1.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raihan0x1/) · [Medium](https://nahiarhd.medium.com/) · [Email](mailto:raihanhd.dev@gmail.com)
